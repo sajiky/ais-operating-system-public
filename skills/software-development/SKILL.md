@@ -1,0 +1,12 @@
+---
+name: software-development
+description: "Use for authorized implementation, diagnosis, testing, or routine technical polish. Do not treat a brainstorm or code review as authority to implement."
+---
+
+# Software Development
+
+**Skill revision v1.0.** Follow newer verified owner directions and all applicable tool and approval rules. This skill does not grant permissions.
+
+Read the authorized task and actual checkout guidance. Identify repository, branch, worktree state, scope and acceptance tests before modifying. Preserve pre-existing edits; choose a reversible slice in the appropriate authorized environment. If it depends on native software or a particular checkout, use that environment or verify the result there after integrating. Version from the start with a scoped branch or worktree and commit verified milestones. Keep secrets and generated assets out of commits; do not publish, deploy or merge without authority.
+
+Run focused tests and exercise the actual user-facing surface for consequential work. A passing compile, quick smoke or simulation is not end-to-end acceptance. Improve minor visual and interaction polish within the agreed design and test the result. Do not change creative direction, controls, balance, scope, credentials, spend, sharing, or security without applicable approval. Report actual changes, test evidence, rollback, open gates and where the user can run it; update authorized project evidence.
