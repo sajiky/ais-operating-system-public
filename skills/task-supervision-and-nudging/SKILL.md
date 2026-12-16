@@ -1,35 +1,32 @@
 ---
 name: task-supervision-and-nudging
-description: "Use to report task status or review a stopped assignment under explicit, time-limited supervision. Reading this guide never starts monitoring or authorizes a message."
+description: "Use for agreed, time-limited collaborative supervision or to report actual assignment status. Reading this guide starts no monitoring and grants no permissions."
 ---
 
 # Task Supervision and Nudging
 
-A nudge asks the existing worker to continue one unfinished assignment. It cannot grant access, extend a deadline or override a pause.
-
-**Persistent Mode** helps a worker continue its own task. **Nudge Mode** lets a separate reviewer check the outcome and intervene under an explicit agreement. Neither guarantees that a worker can restart.
+**Collaborative Supervision Mode** is an opt-in, time-limited agreement. The worker owns the assignment. A separate reviewer checks evidence and offers specific corrections or next tests without taking over. Some setups use **Nudge Mode** as an activation name for the same workflow. **Persistent Mode**, where supported, helps the worker continue its own task; it is not independent review or proof of activity. None of these instructions starts a timer, grants access or guarantees a restart.
 
 ## Report the whole assignment
 
-At each report, give the task and revision, time, worker, current state, evidence, remaining requirements and next permitted step or missing input. Say whether work is actually continuing. A finished step can leave the assignment open.
+State the task and revision, time, owner, evidence, remaining requirements and next permitted action or missing input. For independent workstreams, give each its own status. A finished step is not a finished assignment.
 
-- **Working.** Current evidence shows active work. Leave it alone.
-- **Stopped and incomplete.** The run ended, the result falls short and nobody is continuing. Check what is still possible.
-- **Blocked.** Name the missing input or permission. Check for another safe way forward. If none remains, ask for the smallest missing decision and do not nudge. If a different authorized step remains, confirm the worker has stopped before considering it.
-- **Paused.** Respect the pause. End supervision and wait for fresh authorization.
-- **Complete.** Check every agreed outcome against the actual result, then close supervision.
-- **Unknown.** Silence or an old update proves nothing. Establish the current state and who owns the work before acting.
+- **Working:** Current evidence shows active work. Share a useful finding without interrupting, restarting or duplicating it.
+- **Stopped and incomplete:** Confirm execution ended and no worker is continuing. Check what remains authorized and actionable.
+- **Blocked:** Name the missing dependency. Continue independent authorized work; otherwise ask for the smallest missing input. Do not treat a dependency as a failure to continue.
+- **Paused:** Respect the pause and end supervision. Do not nudge.
+- **Complete:** Compare the actual outcome with the original requirements and close supervision.
+- **Unknown:** Silence is not a stop. Ask for the latest artifact or another concrete signal without freezing unrelated work.
 
 ## Supervise only by agreement
 
-1. Get explicit opt-in for one task and revision. Agree on the result, evidence, worker, reviewer, permitted actions, limits, channel, start, check frequency and end time. Use only supported, authorized ways to check and communicate. If the cadence is unavailable, say so. This guide sets no timer.
-2. At each agreed check, compare current work with the original requirements. Check for changed instructions, a new owner, work already underway and any earlier request whose delivery is uncertain. Resolve uncertainty before sending anything.
-3. Act only during the agreed window. When a stop is confirmed, the result is incomplete and an authorized step remains, send one specific continuation to the same task. Name the evidence, unfinished result, next action and original limits. Ask for evidence of resumption. Keep the existing worker and avoid duplicate assignments.
-4. Record delivery, acknowledgment, actual resumption and the finished result separately. If a message went unanswered, verify what happened before taking another step. Never repeat a nudge for the same stop. A new confirmed stop after verified resumption needs a fresh check.
-5. End supervision on verified completion, expiry, pause or cancellation. Report unfinished work honestly. Any extension needs a new agreement. No check or nudge expands the original authority.
+1. Get explicit opt-in for one assignment and revision. Agree on the acceptance criteria, roles, channel, allowed actions, supported cadence or checkpoints, start and end. If the host cannot check or communicate that way, say so. Use the existing authorized worker and route.
+2. Review changed evidence against the agreed outcome. Send concrete feedback or a clarification only when it can help. A review may recommend a test or identify a blocker; it cannot grant permission or expand scope. The worker assesses it at a natural checkpoint and keeps going where permitted. If nothing useful changed, stay quiet.
+3. After a verified stop on incomplete work with an authorized next step, send one nudge to the existing worker in the same task. Name the evidence, next action and unchanged limits. Check uncertain delivery before retrying; do not duplicate workers or repeat a nudge for the same stop.
+4. Track useful feedback and its results separately from formal nudges. Distinguish receipt, verified resumed work and accepted completion. End supervision when the assignment completes or the window ends, pauses or is cancelled. Any extension requires a new agreement.
 
-## Two fictional decisions
+## Fictional decisions
 
-**Exhibit labels.** A reviewer sees seven of ten drafts. The worker is still editing the eighth. Record “Working” and leave it alone. If the run later ends with three labels missing and the agreed sources are available, a single continuation could ask for those three drafts only. Publication stays outside scope.
+**Active exhibit labels.** The worker is writing the eighth label. The reviewer notices a source says the print is a later edition and sends the page reference with a proposed check. The worker continues without a restart. If the worker later demonstrably stops and three authorized labels remain possible, a single specific nudge may be warranted.
 
-**Recipe index.** Two titles have no source page. The worker has checked every authorized reference and stopped. Record “Blocked” and ask for the missing pages. Do not invent titles, request broader access or keep sending reminders.
+**Uncertain recipe index.** There is no recent status. Ask for the last verified row, not for a restart. If the evidence instead shows progress cannot continue without missing source pages, name that dependency and ask for the pages; do not invent entries.
