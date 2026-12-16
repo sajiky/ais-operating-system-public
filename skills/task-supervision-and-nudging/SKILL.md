@@ -25,6 +25,12 @@ State the task and revision, time, owner, evidence, remaining requirements and n
 3. After a verified stop on incomplete work with an authorized next step, send one nudge to the existing worker in the same task. Name the evidence, next action and unchanged limits. Check uncertain delivery before retrying; do not duplicate workers or repeat a nudge for the same stop.
 4. Track useful feedback and its results separately from formal nudges. Distinguish receipt, verified resumed work and accepted completion. End supervision when the assignment completes or the window ends, pauses or is cancelled. Any extension requires a new agreement.
 
+## Default cadence for a new agreed cycle
+
+The coordinator does the initial review at verified actual handoff pickup (time zero), not when the handoff was posted. Unless the owner chose a different cadence, target an independent review around +30, +90, +150 minutes and coordinator checks around +60, +120, +180. Each role checks hourly; together they alternate about every 30 minutes. These are targets, not a guarantee. Confirm both hosts can schedule the agreed checks and verify the schedules are enabled. If either cannot, disclose the gap and agree on supported checkpoints; never claim the default is running.
+
+Work continues between checks. Skip missed slots rather than catching up, reconcile duplicate checks and receipts, and never send a nudge based on elapsed time alone. Ordinary handoffs and existing cycles stay unchanged unless the owner explicitly changes them.
+
 ## Fictional decisions
 
 **Active exhibit labels.** The worker is writing the eighth label. The reviewer notices a source says the print is a later edition and sends the page reference with a proposed check. The worker continues without a restart. If the worker later demonstrably stops and three authorized labels remain possible, a single specific nudge may be warranted.

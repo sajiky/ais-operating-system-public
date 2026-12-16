@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "ais-operating-system-public",
-  "version": "0.3.0",
+  "version": "0.3.1",
   "description": "Ten guides for setting up handoffs, collaborating during work, and verifying results with AI assistants.",
   "author": {
     "name": "AIS"
@@ -11,7 +11,7 @@
       "interface": {
         "displayName": "AIS Operating System Public",
         "shortDescription": "Ten guides for working with AI assistants",
-        "longDescription": "Set up a verified handoff, give useful feedback while work continues, and decide whether a stopped task needs a nudge. Other guides cover delegation, decisions, research, development, delivery, maintenance and recovery. This collection contains instructions only.",
+        "longDescription": "Set up a verified handoff, give useful feedback while work continues, and use an agreed review cadence without restarting active work. Other guides cover delegation, decisions, research, development, delivery, maintenance and recovery. This collection contains instructions only.",
         "developerName": "AIS",
         "category": "Productivity",
         "capabilities": []

@@ -1,18 +1,18 @@
 # AIS Operating System Public
 
-Version 0.3.0. Created by AIS.
+Version 0.3.1. Created by AIS.
 
-Ten short guides for working with an AI assistant. Choose one for the decision in front of you. This edition explains how an independent reviewer can help active work move forward, clarify uncertain status, and nudge a worker only after a verified stop.
+Ten short guides for working with an AI assistant. Choose one for the decision in front of you. This edition adds a default cadence for an agreed collaborative supervision cycle.
 
 ## How to hand off a task and keep it moving
 
 Imagine a fictional library. You ask, “Tell Dot to reconcile 12 catalog rows.” If your host supports skills, that request may select Handoff Setup. If it doesn’t, open the guide yourself. Reading it connects nothing.
 
-1. **Define done.** Ask for one decision and a reason per row in a private draft. For example, keep the large-print edition because its format differs. Stop after 30 minutes.
+1. **Define done.** Ask for one decision and a reason per row in a private draft. For example, keep the large-print edition because its format differs. Stop after two hours.
 2. **Find the inbox.** Reuse the owner’s approved private inbox. If none exists, verify both participants and host support, then ask once for permission to create a private Space and inbox, test a reply and send just this task. Leave recurring checks off.
 3. **Prove the connection.** Without current proof, use an approved test with a fresh, harmless phrase. The sender must read back Dot’s exact reply in the same conversation and verify the author. If the host lacks access, give the owner an unsent draft to paste once in the verified conversation after checking for duplicates.
 4. **Send once.** Once verified, send the original task only if no earlier copy exists. Resolve any uncertain delivery first. Readback means queued. A matching acknowledgment means received. Evidence of work means running.
-5. **Choose oversight.** Persistent Mode helps a worker continue its own task. Collaborative Supervision Mode adds a separate reviewer for one agreed task and time window. Some setups call it Nudge Mode. Agree on the result, roles, channel and supported checks. Reading this guide starts no timer.
+5. **Choose oversight.** Persistent Mode helps a worker continue its own task. Collaborative Supervision Mode adds a separate reviewer for one agreed task and time window. Some setups call it Nudge Mode. Agree on the result, roles, channel and end time. The coordinator does the initial review at verified handoff pickup (time zero). For this two-hour example, aim for reviewer checks at +30 and +90 minutes and a coordinator check at +60, then stop at the two-hour cutoff. In a longer cycle, coordinator checks continue at +120 and then hourly, alternating with the reviewer. Verify both schedules are supported and enabled; timing is approximate. Work continues between checks. Never catch up on missed checks or nudge just because a check is due. Reading this guide starts no timer and changes no existing cycle.
 6. **Decide at 9 of 12.** If the worker is active and two editions look alike, send their IDs and suggest checking the format before combining them. If you can’t tell whether work is active, ask for the last completed row. Nudge only after you verify the worker stopped and rows 10–12 are still authorized and actionable: “Finish rows 10–12 with reasons. Keep the draft private. Show the next completed row.” Don’t restart active work or resend an uncertain message.
 7. **Verify the result.** A reply confirms receipt, not that work resumed. A newly completed row is evidence of progress. Review all 12 decisions and reasons before calling it complete. End oversight on completion, expiry, pause or cancellation.
 
