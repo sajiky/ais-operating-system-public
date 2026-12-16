@@ -9,7 +9,9 @@ description: "Use for agreed, time-limited collaborative supervision or to repor
 
 ## Report the whole assignment
 
-State the task and revision, time, owner, evidence, remaining requirements and next permitted action or missing input. For independent workstreams, give each its own status. A finished step is not a finished assignment.
+State the task and revision, owner, evidence, remaining requirements and next permitted action or missing input. For independent workstreams, give each its own status. A finished step is not a finished assignment.
+
+Start every report sent to the owner with a visible `Report time: YYYY-MM-DD HH:MM UTC` line (or an equivalent owner-local date and time with its zone or UTC offset). Use the actual time the report is issued, not the scheduled check time or the time an event happened. Label check and evidence times separately when they matter. If no reliable clock is available, write `Report time: unavailable` instead of guessing. This applies to progress, blockers, review summaries and closeouts; it does not require sending a report on a quiet check.
 
 - **Working:** Current evidence shows active work. Share a useful finding without interrupting, restarting or duplicating it.
 - **Stopped and incomplete:** Confirm execution ended and no worker is continuing. Check what remains authorized and actionable.
@@ -32,6 +34,8 @@ The coordinator does the initial review at verified actual handoff pickup (time 
 Work continues between checks. Skip missed slots rather than catching up, reconcile duplicate checks and receipts, and never send a nudge based on elapsed time alone. Ordinary handoffs and existing cycles stay unchanged unless the owner explicitly changes them.
 
 ## Fictional decisions
+
+**Delayed catalog review.** `Report time: 2026-01-15 17:07 UTC` · `Scheduled check: 17:00 UTC` · `Evidence recorded: 16:52 UTC`. If the clock cannot be verified, write `Report time: unavailable`.
 
 **Active exhibit labels.** The worker is writing the eighth label. The reviewer notices a source says the print is a later edition and sends the page reference with a proposed check. The worker continues without a restart. If the worker later demonstrably stops and three authorized labels remain possible, a single specific nudge may be warranted.
 

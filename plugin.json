@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "ais-operating-system-public",
-  "version": "0.3.1",
+  "version": "0.3.2",
   "description": "Ten guides for setting up handoffs, collaborating during work, and verifying results with AI assistants.",
   "author": {
     "name": "AIS"
