@@ -11,6 +11,8 @@ description: "Use for agreed, time-limited collaborative supervision or to repor
 
 State the task and revision, owner, evidence, remaining requirements and next permitted action or missing input. For independent workstreams, give each its own status. A finished step is not a finished assignment.
 
+For each owner-authorized acceptance requirement, reuse its existing number or label and reference the authoritative source/revision. Preserve these through delegation and retries and record owner-authorized amendments explicitly. In the existing task record, map the expected result to evidence linked to the tested artifact/version and an independent verdict: verified, failed or unverified. Keep execution progress separate. Missing proof and stale or mismatched evidence do not establish acceptance. Preserve unaffected verified results and recheck only relevant changed or uncertain evidence. Update at normal checkpoints; use inline notes for simple tasks instead of creating a separate ledger.
+
 Start every report sent to the owner with a visible `Report time: YYYY-MM-DD HH:MM UTC` line (or an equivalent owner-local date and time with its zone or UTC offset). Use the actual time the report is issued, not the scheduled check time or the time an event happened. Label check and evidence times separately when they matter. If no reliable clock is available, write `Report time: unavailable` instead of guessing. This applies to progress, blockers, review summaries and closeouts; it does not require sending a report on a quiet check.
 
 - **Working:** Current evidence shows active work. Share a useful finding without interrupting, restarting or duplicating it.

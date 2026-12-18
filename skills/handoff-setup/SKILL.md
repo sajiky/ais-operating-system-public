@@ -31,7 +31,7 @@ Wait for the owner’s explicit choice. If they decline, create nothing. If they
 
 Check the destination, earlier messages and work already in progress against the owner’s original task and revision. Reuse an existing receipt. If a write might have landed, read it back or ask for the missing receipt. Never send another copy to find out.
 
-On a verified route, send one copy of the requested task with its result, boundaries and reply destination. Preserve the original authority. Dot should verify the handoff before acting. Report the strongest state supported by evidence.
+On a verified route, send one copy of the requested task with its result, boundaries and reply destination. Preserve the original authority. Reuse each acceptance requirement’s number or label and authoritative source/revision through delegation and retries; record owner-authorized amendments explicitly so later evidence can be matched to the right requirement. Dot should verify the handoff before acting. Report the strongest state supported by evidence.
 
 - **Queued** means the sender can read back the task in the intended inbox.
 - **Received** means the verified recipient acknowledged that task and revision.
