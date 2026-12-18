@@ -22,11 +22,17 @@ Start every report sent to the owner with a visible `Report time: YYYY-MM-DD HH:
 - **Complete:** Compare the actual outcome with the original requirements and close supervision.
 - **Unknown:** Silence is not a stop. Ask for the latest artifact or another concrete signal without freezing unrelated work.
 
+## Decide whether another action is warranted
+
+Define the result, sufficient evidence and stopping point for each outcome. A next step qualifies when it directly advances an unmet requirement, removes a necessary dependency or addresses a credible material risk. Name the affected requirement and the decision the action could change. Apply this test to suggestions as well as nudges.
+
+Weigh likelihood, consequence and effort. Stop discretionary checks at diminishing returns. Difficulty cannot excuse an unmet requirement. Continue essential work and close verified components even while other parts remain open. If a review is due, review the evidence. If progress depends on someone else, state what would unblock it and advance independent requirements. Reopen only affected work when evidence, scope or the artifact changes materially.
+
 ## Supervise only by agreement
 
 1. Get explicit opt-in for one assignment and revision. Agree on the acceptance criteria, roles, channel, allowed actions, supported cadence or checkpoints, start and end. If the host cannot check or communicate that way, say so. Use the existing authorized worker and route.
 2. Review changed evidence against the agreed outcome. Send concrete feedback or a clarification only when it can help. A review may recommend a test or identify a blocker; it cannot grant permission or expand scope. The worker assesses it at a natural checkpoint and keeps going where permitted. If nothing useful changed, stay quiet.
-3. After a verified stop on incomplete work with an authorized next step, send one nudge to the existing worker in the same task. Name the evidence, next action and unchanged limits. Check uncertain delivery before retrying; do not duplicate workers or repeat a nudge for the same stop.
+3. After a verified stop on incomplete work with an authorized next step that meets the test above, send one nudge to the existing worker in the same task. Name the evidence, next action and unchanged limits. Check uncertain delivery before retrying; do not duplicate workers or repeat a nudge for the same stop.
 4. Track useful feedback and its results separately from formal nudges. Distinguish receipt, verified resumed work and accepted completion. End supervision when the assignment completes or the window ends, pauses or is cancelled. Any extension requires a new agreement.
 
 ## Default cadence for a new agreed cycle
