@@ -30,16 +30,16 @@ Weigh likelihood, consequence and effort. Stop discretionary checks at diminishi
 
 ## Supervise only by agreement
 
-1. Get explicit opt-in for one assignment and revision. Agree on the acceptance criteria, roles, channel, allowed actions, supported cadence or checkpoints, start and end. If the host cannot check or communicate that way, say so. Use the existing authorized worker and route.
+1. Get explicit opt-in for one authorized assignment and revision, whether directly activated, relayed from approved design or a full traditional handoff. Agree on the approved design source/revision where applicable, scope, acceptance criteria, roles, channel, allowed actions, supported cadence or checkpoints, start and end. Both concise design-first activation and an explicitly chosen full traditional handoff remain viable for new work; opt-in supervision is independent of that choice. Use the existing task identity and compact task/progress and acceptance record rather than creating duplicate work or another specification. If the host cannot check or communicate that way, say so. Use the existing authorized worker and route.
 2. Review changed evidence against the agreed outcome. Send concrete feedback or a clarification only when it can help. A review may recommend a test or identify a blocker; it cannot grant permission or expand scope. The worker assesses it at a natural checkpoint and keeps going where permitted. If nothing useful changed, stay quiet.
 3. After a verified stop on incomplete work with an authorized next step that meets the test above, send one nudge to the existing worker in the same task. Name the evidence, next action and unchanged limits. Check uncertain delivery before retrying; do not duplicate workers or repeat a nudge for the same stop.
 4. Track useful feedback and its results separately from formal nudges. Distinguish receipt, verified resumed work and accepted completion. End supervision when the assignment completes or the window ends, pauses or is cancelled. Any extension requires a new agreement.
 
 ## Default cadence for a new agreed cycle
 
-The coordinator does the initial review at verified actual handoff pickup (time zero), not when the handoff was posted. Unless the owner chose a different cadence, target an independent review around +30, +90, +150 minutes and coordinator checks around +60, +120, +180. Each role checks hourly; together they alternate about every 30 minutes. These are targets, not a guarantee. Confirm both hosts can schedule the agreed checks and verify the schedules are enabled. If either cannot, disclose the gap and agree on supported checkpoints; never claim the default is running.
+The coordinator does the initial review at verified actual pickup of the authorized activation (time zero), whether direct or relayed from shared design or a full traditional handoff, not when a message was posted or design edited. Unless the owner chose a different cadence, target an independent review around +30, +90, +150 minutes and coordinator checks around +60, +120, +180. Each role checks hourly; together they alternate about every 30 minutes. These are targets, not a guarantee. Confirm both hosts can schedule the agreed checks and verify the schedules are enabled. If either cannot, disclose the gap and agree on supported checkpoints; never claim the default is running.
 
-Work continues between checks. Skip missed slots rather than catching up, reconcile duplicate checks and receipts, and never send a nudge based on elapsed time alone. Ordinary handoffs and existing cycles stay unchanged unless the owner explicitly changes them.
+Work continues between checks. Skip missed slots rather than catching up, reconcile duplicate checks and receipts, and never send a nudge based on elapsed time alone. Ordinary work activations do not start supervision. Existing cycles stay unchanged unless the owner explicitly changes them.
 
 ## Fictional decisions
 
